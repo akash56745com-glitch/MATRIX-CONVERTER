@@ -4,15 +4,12 @@ const dotenv = require('dotenv');
 const multer = require('multer');
 const sharp = require('sharp');
 const ffmpeg = require('fluent-ffmpeg');
+const ffmpegBinaryPath = require('ffmpeg-static');
+const ffprobeBinaryPath = require('ffprobe-static').path;
 const ffmpegPath = require('path');
 
-ffmpeg.setFfmpegPath(
-    'C:\\Users\\akash\\Dropbox\\ffmpeg-9.1-essentials_build\\bin\\ffmpeg.exe'
-);
-
-ffmpeg.setFfprobePath(
-    'C:\\Users\\akash\\Dropbox\\ffmpeg-9.1-essentials_build\\bin\\ffprobe.exe'
-);
+ffmpeg.setFfmpegPath(ffmpegBinaryPath);
+ffmpeg.setFfprobePath(ffprobeBinaryPath);
 
 const fs = require('fs/promises');
 const os = require('os');
