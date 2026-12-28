@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#070b09">
+    <meta name="description" content="MATRIX CONVERTER - Convert your files quickly and effortlessly.">
+
+    <title>MATRIX CONVERTER | Universal File Converter</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-grid"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">M</span>
+            <span>MATRIX<span class="logo-green">.</span></span>
+        </a>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#converter">CONVERTER</a>
+            <a href="#tools">TOOLS</a>
+        </nav>
+
+        <div class="system-status">
+            <span class="status-dot"></span>
+            ALL SYSTEMS OPERATIONAL
+        </div>
+
+    </header>
+
+    <main id="home">
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    THE UNIVERSAL FILE CONVERTER
+                </div>
+
+                <h1>
+                    YOUR FILES.<br>
+                    <span>YOUR FORMAT.</span><br>
+                    ZERO LIMITS.
+                </h1>
+
+                <p>
+                    One powerful platform to transform your files.
+                    Simple, fast and effortless.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#converter" class="main-button">
+                        START CONVERTING <span>→</span>
+                    </a>
+
+                    <a href="#tools" class="secondary-button">
+                        EXPLORE TOOLS
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <strong>01</strong>
+                        <span>UPLOAD</span>
+                    </div>
+
+                    <div class="stat-divider"></div>
+
+                    <div>
+                        <strong>02</strong>
+                        <span>CONVERT</span>
+                    </div>
+
+                    <div class="stat-divider"></div>
+
+                    <div>
+                        <strong>03</strong>
+                        <span>DOWNLOAD</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-decoration">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="core-card">
+                    <div class="core-top">
+                        <span>MATRIX CORE</span>
+                        <span class="core-online">● ONLINE</span>
+                    </div>
+
+                    <div class="core-symbol">M</div>
+
+                    <div class="core-bottom">
+                        <span>FILE PROCESSING ENGINE</span>
+                        <span>VERSION 1.0</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="converter" class="converter-section">
+
+            <div class="section-heading">
+                <span class="section-label">01 / CONVERSION ENGINE</span>
+                <h2>CONVERT YOUR FILES</h2>
+                <p>Everything starts with a single upload.</p>
+            </div>
+
+            <div class="converter-card">
+
+                <div class="converter-card-header">
+                    <div>
+                        <span class="window-dot"></span>
+                        <span class="window-dot"></span>
+                        <span class="window-dot"></span>
+                    </div>
+
+                    <span class="engine-label">MATRIX CONVERSION TERMINAL</span>
+
+                    <span class="engine-version">ENGINE ACTIVE</span>
+                </div>
+
+                <div class="converter-inner">
+
+                    <div class="upload-box" id="uploadBox">
+
+                        <div class="upload-icon">↑</div>
+
+                        <h3>DROP YOUR FILE HERE</h3>
+
+                        <p>Drag and drop your file or browse from your device.</p>
+
+                        <input type="file" id="fileInput" hidden>
+
+                        <button id="browseBtn">
+                            SELECT FILE <span>→</span>
+                        </button>
+
+                        <div id="fileInfo"></div>
+
+                        <div class="upload-formats">
+                            SUPPORTED FILES · IMAGE · AUDIO · VIDEO · DOCUMENT
+                        </div>
+
+                    </div>
+
+                    <div class="conversion-controls">
+
+                        <div class="format-heading">
+                            <label for="formatSelect">SELECT OUTPUT FORMAT</label>
+                            <span>STEP 02</span>
+                        </div>
+
+                        <select id="formatSelect">
+                            <option value="">SELECT FORMAT</option>
+                        </select>
+
+                        <button id="convertBtn">
+                            CONVERT FILE <span>→</span>
+                        </button>
+
+                    </div>
+
+                    <div id="result"></div>
+
+                </div>
+
+            </div>
+
+            <div class="converter-note">
+                <span>✦</span>
+                YOUR FILES ARE PROCESSED THROUGH THE MATRIX CONVERSION ENGINE.
+            </div>
+
+        </section>
+
+        <section id="tools" class="tools-section">
+
+            <div class="section-heading">
+                <span class="section-label">02 / AVAILABLE SYSTEMS</span>
+                <h2>POWERFUL CONVERSION TOOLS</h2>
+                <p>Everything you need, in one place.</p>
+            </div>
+
+            <div class="tools-grid">
+
+                <div class="tool-card">
+                    <div class="tool-icon">▧</div>
+                    <span class="tool-number">01</span>
+                    <h3>IMAGE CONVERTER</h3>
+                    <p>Transform images between popular formats with ease.</p>
+                    <div class="tool-status">● IMAGE ENGINE</div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">♫</div>
+                    <span class="tool-number">02</span>
+                    <h3>AUDIO CONVERTER</h3>
+                    <p>Convert audio files into your preferred formats.</p>
+                    <div class="tool-status">● AUDIO ENGINE</div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">▷</div>
+                    <span class="tool-number">03</span>
+                    <h3>VIDEO CONVERTER</h3>
+                    <p>Transform video files into supported formats.</p>
+                    <div class="tool-status">● VIDEO ENGINE</div>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">▤</div>
+                    <span class="tool-number">04</span>
+                    <h3>DOCUMENT TOOLS</h3>
+                    <p>Explore document and PDF conversion capabilities.</p>
+                    <div class="tool-status">● DOCUMENT ENGINE</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="features-section">
+
+            <div class="feature-item">
+                <span>✦</span>
+                <h3>FAST PROCESSING</h3>
+                <p>Efficient file conversion.</p>
+            </div>
+
+            <div class="feature-item">
+                <span>⬡</span>
+                <h3>SECURE WORKFLOW</h3>
+                <p>Built with file safety in mind.</p>
+            </div>
+
+            <div class="feature-item">
+                <span>◇</span>
+                <h3>SIMPLE EXPERIENCE</h3>
+                <p>Easy conversion workflow.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <a href="#home" class="footer-logo">
+            MATRIX<span>.</span>
+        </a>
+
+        <p>ENGINEERED FOR EFFORTLESS FILE CONVERSION.</p>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026 MATRIX CONVERTER. ALL RIGHTS RESERVED.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
